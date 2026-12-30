@@ -1,5 +1,6 @@
 
 # Hi, I'm Arnav Bhanage
+Check out my [personal portfolio website](https://arnavbhanagedev.vercel.app/) to explore my projects, experience and technical interests.
 
 ### Computer Engineering Student | Applied AI | Financial Technology
 
@@ -62,12 +63,6 @@ liquidity forecasting, anti-money laundering and post-quantum cryptography.
 - Financial time-series forecasting
 - Enterprise AI and root cause analysis
 - Post-quantum security for financial transactions
-
-## Beyond Engineering
-
-Research Head — Indian Youth Parliament
-
-Interested in financial markets, economic policy, research and football.
 
 ---
 
