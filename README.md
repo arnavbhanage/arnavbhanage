@@ -1,19 +1,77 @@
 
-<h1 align="center">Hi 👋, I'm Arnav Bhanage</h1>
-<h3 align="center">An ambitious developer from India</h3>
+# Hi, I'm Arnav Bhanage
+
+### Computer Engineering Student | Applied AI | Financial Technology
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arnavbhanage&label=Profile%20views&color=0e75b6&style=flat" alt="arnavbhanage" /> </p>
 
-- 🌱 I’m currently learning **Machine Learning, Data Structures and Algorithms, and DBMS like MongoDB, MYSQL.**
+## About Me
 
-- 📫 How to reach me **abhanage06@gmail.com**
+I am a Computer Engineering student interested in building intelligent,
+reliable and secure financial systems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+My interests lie at the intersection of artificial intelligence, financial
+infrastructure, backend engineering and applied machine learning. I focus
+on understanding real-world problems and developing systems that prioritise
+accuracy, reliability, explainability and security.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+Currently, I am exploring payment infrastructure, automated reconciliation,
+liquidity forecasting, anti-money laundering and post-quantum cryptography.
+
+## Professional Experience
+
+### Reliance Jio | AI Intern
+
+- Working on AI-driven root cause analysis for telecom infrastructure.
+- Exploring automated log analysis, anomaly detection and proactive
+  issue resolution.
+- Learning about enterprise AI systems and backend infrastructure.
+
+## Projects
+
+| Project | Description |
+| :--- | :--- |
+| **FLOWORA** | Payment reconciliation and treasury intelligence engine for payment aggregators, currently under development. |
+| **AML** | Machine learning-based transaction monitoring and anti-money laundering system. |
+| **PQC** | Post-quantum cryptographic security layer designed for integration into financial applications. |
+| **PICKYTALKER** | Intelligent ranking and recommendation system using machine learning. |
+
+## Technical Interests
+
+- Applied Artificial Intelligence
+- Financial Infrastructure and Payment Systems
+- Machine Learning and Data Engineering
+- Backend Engineering
+- Post-Quantum Cryptography
+- Retrieval-Augmented Generation
+- Intelligent Automation
+
+## Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Currently Exploring
+
+- Double-entry accounting and payment reconciliation
+- Treasury intelligence and liquidity optimisation
+- Financial time-series forecasting
+- Enterprise AI and root cause analysis
+- Post-quantum security for financial transactions
+
+## Beyond Engineering
+
+Research Head — Indian Youth Parliament
+
+Interested in financial markets, economic policy, research and football.
+
+---
+
+*Building intelligent systems that solve consequential problems.*
 
 
 <!--
